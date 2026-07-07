@@ -1,0 +1,222 @@
+{
+  "slug": "/",
+  "title": "Penta Security",
+  "sections": [
+    {
+      "id": "home-hero",
+      "type": "hero",
+      "enabled": true,
+      "data": {
+        "eyebrow": "믿을 수 있는 사회, 펜타시큐리티의 보안기술이 만들어 갑니다.",
+        "title": "Technology\nFor Trust",
+        "visualPreset": "default-geometric",
+        "backgroundImage": null
+      }
+    },
+    {
+      "id": "home-news",
+      "type": "news",
+      "enabled": true,
+      "data": {
+        "moreLink": {
+          "label": "펜타시큐리티 소식 더 보기",
+          "href": "/resources/news"
+        },
+        "items": [
+          {
+            "id": "news-001",
+            "badge": "NEW",
+            "title": "펜타시큐리티, ‘대한민국 IT서비스 혁신대상’ 과기정통부 장관상 수상",
+            "date": "2025-11-17",
+            "href": "/resources/news/news-001"
+          },
+          {
+            "id": "news-002",
+            "badge": "NEW",
+            "title": "펜타시큐리티·한국산업단지경영자연합회, 산업단지 기업 보안 협력 MOU 체결",
+            "date": "2025-11-13",
+            "href": "/resources/news/news-002"
+          },
+          {
+            "id": "news-003",
+            "badge": "",
+            "title": "펜타시큐리티, FISCON 2025에서 차세대 통합 인증보안 선보인다",
+            "date": "2025-11-10",
+            "href": "/resources/news/news-003"
+          },
+          {
+            "id": "news-004",
+            "badge": "",
+            "title": "펜타시큐리티, 서울투자청 ‘CORE 2025’ 해외 투자 유망 기업 선정",
+            "date": "2025-09-30",
+            "href": "/resources/news/news-004"
+          },
+          {
+            "id": "news-005",
+            "badge": "",
+            "title": "펜타시큐리티, 서울투자청 ‘CORE 2025’ 해외 투자 유망 기업 선정",
+            "date": "2025-09-30",
+            "href": "/resources/news/news-005"
+          },
+          {
+            "id": "news-006",
+            "badge": "",
+            "title": "AI 기반 개인정보 자동 마스킹 SaaS ‘클라우드브릭 마스크’ 출시 기념 이벤트",
+            "date": "2025-09-24",
+            "href": "/resources/news/news-006"
+          }
+        ]
+      }
+    },
+    {
+      "id": "home-subscribe",
+      "type": "subscribe",
+      "enabled": true,
+      "data": {
+        "layoutPreset": "text-input-button",
+        "items": [
+          {
+            "id": "subscribe-text",
+            "type": "text",
+            "value": "뉴스레터를 구독하고 IT 및 보안 관련 소식을 받아보세요."
+          },
+          {
+            "id": "subscribe-input",
+            "type": "input",
+            "name": "email",
+            "placeholder": "E-mail을 입력해주세요"
+          },
+          {
+            "id": "subscribe-button",
+            "type": "button",
+            "label": "구독하기",
+            "href": "/subscribe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "home-products",
+      "type": "productTabs",
+      "enabled": true,
+      "data": {
+        "headline": "펜타시큐리티는\n사이버 시큐리티 전 영역에 대한 해답을 제시합니다.",
+        "tabs": [
+          {
+            "id": "damo",
+            "label": "데이터 보안",
+            "category": "암호 플랫폼",
+            "productName": "D.AMO",
+            "logo": "/assets/logos/damo.svg",
+            "description": "국내 데이터 암호화 시장 점유율 1위, 최다 레퍼런스\n암호화가 적용된 서버 20,000+\n일본, 이태리 등 해외 수출",
+            "button": {
+              "label": "자세히 보기",
+              "href": "/products/damo"
+            },
+            "visual": {
+              "type": "asset",
+              "value": "/assets/products/damo-visual.svg"
+            }
+          },
+          {
+            "id": "wapples",
+            "label": "웹 보안",
+            "category": "지능형 WAPP 솔루션",
+            "productName": "WAPPLES",
+            "logo": "/assets/logos/wapples.svg",
+            "description": "WAPPLES 내용으로 수정\n암호화가 적용된 서버 20,000+\n일본, 이태리 등 해외 수출",
+            "button": {
+              "label": "자세히 보기",
+              "href": "/products/wapples"
+            },
+            "visual": {
+              "type": "asset",
+              "value": "/assets/products/wapples-visual.svg"
+            }
+          },
+          {
+            "id": "isign",
+            "label": "인증 보안",
+            "category": "인증 보안 플랫폼",
+            "productName": "iSIGN",
+            "logo": "/assets/logos/isign.svg",
+            "description": "iSIGN 내용으로 수정\n암호화가 적용된 서버 20,000+\n일본, 이태리 등 해외 수출",
+            "button": {
+              "label": "자세히 보기",
+              "href": "/products/isign"
+            },
+            "visual": {
+              "type": "asset",
+              "value": "/assets/products/isign-visual.svg"
+            }
+          },
+          {
+            "id": "cloudbric",
+            "label": "클라우드 보안",
+            "category": "클라우드 SaaS 보안 플랫폼",
+            "productName": "Cloudbric",
+            "logo": "/assets/logos/cloudbric.svg",
+            "description": "클라우드 웹보안 SaaS 리더\nSC Awards Europe ‘Best SME Security Solution’ 수상\n일본, 북미, 유럽 등 글로벌 기업 고객 800+",
+            "button": {
+              "label": "자세히 보기",
+              "href": "/products/cloudbric"
+            },
+            "visual": {
+              "type": "asset",
+              "value": "/assets/products/cloudbric-visual.svg"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "home-stats",
+      "type": "stats",
+      "enabled": true,
+      "data": {
+        "items": [
+          { "id": "customers", "label": "고객", "value": "9000+" },
+          { "id": "branches", "label": "해외지사", "value": "일본 · 베트남 · 아랍에미리트" },
+          { "id": "globalCustomers", "label": "글로벌 고객", "value": "800+" },
+          { "id": "partners", "label": "글로벌 파트너", "value": "385" },
+          { "id": "awards", "label": "제품기술 수상", "value": "47" },
+          { "id": "patents", "label": "국내외 기술 특허", "value": "135" },
+          { "id": "engineers", "label": "기술 인력 비중", "value": "60%+" }
+        ]
+      }
+    },
+    {
+      "id": "home-awards",
+      "type": "awards",
+      "enabled": true,
+      "data": {
+        "items": [
+          {
+            "id": "frost",
+            "logo": "/assets/awards/frost-sullivan.svg",
+            "title": "비즈니스 컨설팅 기업\nFrost & Sullivan",
+            "description": "2024 Frost & Sullivan Best Practices\nAward에서 올해의 한국 웹 애플리케이션 방화벽\n기업으로 선정되었습니다."
+          },
+          {
+            "id": "gartner",
+            "logo": "/assets/awards/gartner.svg",
+            "title": "글로벌 IT 시장조사기관\n가트너(Gartner)",
+            "description": "2023년 클라우드 웹 애플리케이션 및\nAPI 보호 마켓 가이드에서 대표 벤더로\n선정되었습니다."
+          },
+          {
+            "id": "globee",
+            "logo": "/assets/awards/globee.svg",
+            "title": "글로벌 비즈니스 시상식\nGlobee Award",
+            "description": "2024 Globee Award에서\nWAPPLES가 최고의 보안 하드웨어\n부문 금상을 수상했습니다."
+          },
+          {
+            "id": "cyber-security",
+            "logo": "/assets/awards/cyber-security.svg",
+            "title": "웹 애플리케이션 보안 부문 수상\nCyber Security Awards",
+            "description": "2026 Cyber Security Awards에서\nWAPPLES가 웹 애플리케이션\n보안 부문에서 수상했습니다."
+          }
+        ]
+      }
+    }
+  ]
+}
