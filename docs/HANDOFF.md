@@ -18,8 +18,17 @@
   - 메인 `/`
   - D.AMO 개요 `/products/data-security`
   - D.AMO 라인업 상세 `/products/data-security/[lineup]` (`on-application`, `on-db`, `on-os`)
-- 콘텐츠 소스: 모든 페이지가 `src/content` JSON + `src/lib/content` 로더 기반으로 통일.
-- 다음 단계: 기존 3개 페이지 반응형 구현 → 신규 페이지 지속 추가.
+- 콘텐츠 소스: 모든 페이지가 `src/content` JSON + `src/lib/content` 로더 기반으로 통일 완료.
+- 반응형: 위 3개 페이지 모바일/태블릿/데스크톱 대응 완료. 세부 반영값은 `RESPONSIVE_IMPLEMENTATION_PLAN.md`의 "구현 완료 메모" 참조.
+- 검증 상태: `npm run typecheck`, `npm run lint`, `npm run build` 모두 통과.
+- 다음 단계: **신규 페이지 지속 추가** (STATIC_SITE_PLAN.md의 "신규 페이지 추가 표준 절차"와 "사이트맵 초안" 기준).
+
+## Git / 원격 저장소
+
+- 원격: `origin` = `https://github.com/tiper2066/penta-website-renewal.git` (기본 브랜치 `main`).
+- 목적 변경에 따라 이전 저장소 대신 위 저장소를 사용합니다.
+- `.gitignore`로 `node_modules`, `.next`, `next-env.d.ts` 등을 제외합니다.
+- 작업 후 `git add -A && git commit && git push` 흐름으로 반영합니다.
 
 ## 코드 구조
 
@@ -86,7 +95,8 @@ public/
 ## 다음 채팅 시작 문구 예시
 
 ```txt
-docs/STATIC_SITE_PLAN.md와 docs/RESPONSIVE_IMPLEMENTATION_PLAN.md 기준으로
-기존 3개 페이지 반응형 구현을 이어가 주세요. 공통 Header/Footer부터 시작하고
-각 섹션 완료 후 lint/typecheck/build 검증을 해주세요.
+docs/STATIC_SITE_PLAN.md 기준으로 신규 페이지를 추가해 주세요.
+"신규 페이지 추가 표준 절차"(콘텐츠 JSON → 타입/로더 → 페이지 조립 → 반응형 → 검증)를
+따르고, 공통 SiteHeader/SiteFooter와 재사용 컴포넌트를 활용해 주세요.
+각 페이지 완료 후 lint/typecheck/build 검증을 해주세요.
 ```
