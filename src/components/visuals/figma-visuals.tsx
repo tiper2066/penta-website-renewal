@@ -11,28 +11,6 @@ const glassStyle = {
   WebkitBackdropFilter: "blur(30px)",
 } satisfies CSSProperties;
 
-export function HeroMainVisual() {
-  return (
-    <div className="relative h-full min-h-[720px] w-full" aria-hidden="true">
-      <div className="absolute left-[320px] top-[96px] h-[396px] w-[396px] rounded-full bg-brand-yellow shadow-[34px_34px_56px_rgba(254,203,9,0.28)] max-lg:left-[22%] max-lg:top-[130px]" />
-      <div className="absolute right-0 top-[178px] h-[253px] w-[253px] bg-brand-blue max-lg:right-[-70px]" />
-      <div
-        className="absolute left-[592px] top-[154px] h-[387px] w-[387px] border border-white/50 bg-white/30 shadow-[42px_34px_62px_rgba(39,67,143,0.28),0_8px_34px_rgba(0,0,0,0.08)] max-lg:left-[48%]"
-        style={{
-          ...glassStyle,
-          clipPath: "polygon(0% 0%, 79% 0%, 100% 21%, 100% 100%, 0% 100%)",
-        }}
-      >
-        <div className="absolute inset-0 opacity-25" style={{ backgroundImage: noise300 }} />
-      </div>
-      <div
-        className="absolute left-[118px] top-[330px] h-[82px] w-[82px] bg-brand-cyan"
-        style={{ clipPath: "polygon(50% 0%, 0% 100%, 100% 100%)", transform: "scaleX(-1) rotate(-45deg)" }}
-      />
-    </div>
-  );
-}
-
 export function ProductVisual({ productId }: { productId: string }) {
   if (productId === "wapples") {
     return <WapplesVisual />;
