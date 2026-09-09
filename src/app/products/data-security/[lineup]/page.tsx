@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
+import { RevealOnScroll } from "@/components/ui/reveal-on-scroll";
 import { TabLink } from "@/components/ui/tab-link";
 import { getDataSecurityLineup, getDataSecurityLineups } from "@/lib/content/pages";
 import { getSiteContent } from "@/lib/content/site";
@@ -77,14 +78,14 @@ export default async function DataSecurityLineupPage({
               })}
             </div>
 
-            <div className="mt-7">
-              <p className="mb-7 text-[20px] font-bold leading-[32px] text-(--color-text-primary) md:text-[26px] md:leading-[38px]">
-                {activeLineup.description}
-              </p>
+            <p className="mt-7 mb-7 text-[20px] font-bold leading-[32px] text-(--color-text-primary) md:text-[26px] md:leading-[38px]">
+              {activeLineup.description}
+            </p>
 
-              <div className="flex flex-col gap-4">
-                {activeLineup.cards.map((card) => (
-                  <article key={card.title} className="rounded-xl border border-[#e5e8ed] bg-[#fafbfc] px-5 py-6 md:px-9 md:py-8">
+            <div className="flex flex-col gap-4">
+              {activeLineup.cards.map((card) => (
+                <RevealOnScroll key={`${slug}-${card.title}`}>
+                  <article className="rounded-xl border border-[#e5e8ed] bg-[#fafbfc] px-5 py-6 md:px-9 md:py-8">
                     <div className="mb-[18px] flex items-center gap-4">
                       <span className="h-6 w-1 shrink-0 rounded-sm bg-(--color-text-accent)" aria-hidden="true" />
                       <h2 className="text-[20px] font-bold text-(--color-text-primary) md:text-[22px]">{card.title}</h2>
@@ -105,8 +106,8 @@ export default async function DataSecurityLineupPage({
                       ))}
                     </div>
                   </article>
-                ))}
-              </div>
+                </RevealOnScroll>
+              ))}
             </div>
           </div>
         </section>

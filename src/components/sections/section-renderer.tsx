@@ -1,4 +1,5 @@
 import type { HomeSection } from "@/lib/content/types";
+import { RevealOnScroll } from "@/components/ui/reveal-on-scroll";
 
 import { AwardsSectionView } from "./awards-section";
 import { HeroSectionView } from "./hero-section";
@@ -16,14 +17,34 @@ export function SectionRenderer({ section }: SectionRendererProps) {
     case "hero":
       return <HeroSectionView section={section} />;
     case "news":
-      return <NewsSectionView section={section} />;
+      return (
+        <RevealOnScroll>
+          <NewsSectionView section={section} />
+        </RevealOnScroll>
+      );
     case "subscribe":
-      return <SubscribeSectionView section={section} />;
+      return (
+        <RevealOnScroll>
+          <SubscribeSectionView section={section} />
+        </RevealOnScroll>
+      );
     case "productTabs":
-      return <ProductTabsSectionView section={section} />;
+      return (
+        <RevealOnScroll>
+          <ProductTabsSectionView section={section} />
+        </RevealOnScroll>
+      );
     case "stats":
-      return <StatsSectionView section={section} />;
+      return (
+        <RevealOnScroll>
+          <StatsSectionView section={section} />
+        </RevealOnScroll>
+      );
     case "awards":
-      return <AwardsSectionView section={section} />;
+      return (
+        <RevealOnScroll>
+          <AwardsSectionView section={section} />
+        </RevealOnScroll>
+      );
   }
 }

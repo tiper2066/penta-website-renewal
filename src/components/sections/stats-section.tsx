@@ -1,3 +1,4 @@
+import { SlotStatValue } from "@/components/ui/slot-stat-value";
 import { cn } from "@/lib/utils";
 import type { StatsSection } from "@/lib/content/types";
 
@@ -24,9 +25,7 @@ export function StatsSectionView({ section }: StatsSectionProps) {
                 <span className="block text-[15px] font-normal leading-[1.35] text-(--color-text-sub) md:text-[16px]">
                   {item.label}
                 </span>
-                <strong className="mt-1.5 block text-[18px] font-bold leading-[1.2] tracking-[-0.03em] text-(--color-text-primary) md:mt-2 md:whitespace-nowrap md:text-[24px]">
-                  {item.value}
-                </strong>
+                <SlotStatValue value={item.value} />
               </div>
             );
           })}

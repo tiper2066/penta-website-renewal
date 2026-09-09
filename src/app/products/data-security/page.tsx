@@ -8,6 +8,7 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { Button } from "@/components/ui/button";
 import { PrimaryCtaLink } from "@/components/ui/primary-cta-link";
+import { RevealOnScroll } from "@/components/ui/reveal-on-scroll";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { getDataSecurityPage } from "@/lib/content/pages";
 import { getSiteContent } from "@/lib/content/site";
@@ -72,80 +73,92 @@ export default function DataSecurityPage() {
           </div>
         </section>
 
-        <section className="bg-[#f2f2f2]">
-          <div className="penta-container">
-            <h2 className="text-balance whitespace-pre-line text-[28px] font-bold leading-[1.42] text-(--color-text-primary) md:text-[34px]">
-              {problem.heading}
-            </h2>
-            <p className="mt-6 max-w-[1060px] whitespace-pre-line text-[18px] leading-8 text-(--color-text-sub)">
-              {problem.description}
-            </p>
-          </div>
-        </section>
-
-        <section className="bg-[#f2f2f2] py-[60px] md:py-[100px]">
-          <div className="penta-container">
-            <SectionHeading>{benefits.heading}</SectionHeading>
-            <div className="mt-8 grid gap-4 md:mt-11 md:grid-cols-2 md:gap-6 xl:grid-cols-4">
-              {benefits.items.map((benefit) => (
-                <article
-                  key={benefit.number}
-                  className="rounded-[10px] border border-[#e5e8ed] bg-white p-6 md:min-h-[260px] md:px-7 md:py-8"
-                >
-                  <span className="text-[22px] font-bold text-(--color-text-accent)">{benefit.number}</span>
-                  <h3 className="mt-3.5 text-[19px] font-semibold leading-[27px] text-(--color-text-primary)">
-                    {benefit.title}
-                  </h3>
-                  <p className="mt-3.5 text-[15px] leading-6 text-(--color-text-sub)">{benefit.description}</p>
-                </article>
-              ))}
+        <RevealOnScroll>
+          <section className="bg-[#f2f2f2]">
+            <div className="penta-container">
+              <h2 className="text-balance whitespace-pre-line text-[28px] font-bold leading-[1.42] text-(--color-text-primary) md:text-[34px]">
+                {problem.heading}
+              </h2>
+              <p className="mt-6 max-w-[1060px] whitespace-pre-line text-[18px] leading-8 text-(--color-text-sub)">
+                {problem.description}
+              </p>
             </div>
-            <div className="mt-8 flex min-h-[200px] items-center justify-center overflow-hidden rounded-[14px] bg-[#7c7c7c] p-10 text-[15px] text-[#d6d9de] md:mt-11 md:min-h-[440px]">
-              {benefits.imagePlaceholder}
-            </div>
-          </div>
-        </section>
+          </section>
+        </RevealOnScroll>
 
-        <section className="bg-[#f2f2f2] pb-[60px] md:pb-[100px]">
-          <div className="penta-container">
-            <SectionHeading>{lineup.heading}</SectionHeading>
-            <div className="mt-8 flex flex-col gap-4 md:mt-[43px]">
-              {lineup.items.map((item) => (
-                <Link
-                  key={item.name}
-                  href={`/products/data-security/${item.slug}`}
-                  className="flex flex-col gap-4 rounded-xl border border-[#e5e8ed] bg-white px-7 py-7 md:flex-row md:items-center md:gap-8 md:px-9"
-                >
-                  <h3 className="rounded-[6px] bg-[#edf2ff] px-6 py-4 text-center text-[20px] font-semibold text-(--color-text-accent) md:min-w-[300px]">
-                    {item.name}
-                  </h3>
-                  <p className="text-[16px] leading-[26px] text-(--color-text-sub)">{item.description}</p>
-                </Link>
-              ))}
+        <RevealOnScroll>
+          <section className="bg-[#f2f2f2] py-[60px] md:py-[100px]">
+            <div className="penta-container">
+              <SectionHeading>{benefits.heading}</SectionHeading>
+              <div className="mt-8 grid gap-4 md:mt-11 md:grid-cols-2 md:gap-6 xl:grid-cols-4">
+                {benefits.items.map((benefit) => (
+                  <article
+                    key={benefit.number}
+                    className="rounded-[10px] border border-[#e5e8ed] bg-white p-6 md:min-h-[260px] md:px-7 md:py-8"
+                  >
+                    <span className="text-[22px] font-bold text-(--color-text-accent)">{benefit.number}</span>
+                    <h3 className="mt-3.5 text-[19px] font-semibold leading-[27px] text-(--color-text-primary)">
+                      {benefit.title}
+                    </h3>
+                    <p className="mt-3.5 text-[15px] leading-6 text-(--color-text-sub)">{benefit.description}</p>
+                  </article>
+                ))}
+              </div>
+              <div className="mt-8 flex min-h-[200px] items-center justify-center overflow-hidden rounded-[14px] bg-[#7c7c7c] p-10 text-[15px] text-[#d6d9de] md:mt-11 md:min-h-[440px]">
+                {benefits.imagePlaceholder}
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        </RevealOnScroll>
 
-        <section className="bg-[#f2f2f2]">
-          <div className="penta-container">
-            <div className="flex h-[180px] items-center justify-center rounded-[14px] bg-[#7c7c7c] text-[15px] text-[#d6d9de] md:h-[260px]">
-              {awardsPlaceholder}
+        <RevealOnScroll>
+          <section className="bg-[#f2f2f2] pb-[60px] md:pb-[100px]">
+            <div className="penta-container">
+              <SectionHeading>{lineup.heading}</SectionHeading>
+              <div className="mt-8 flex flex-col gap-4 md:mt-[43px]">
+                {lineup.items.map((item) => (
+                  <Link
+                    key={item.name}
+                    href={`/products/data-security/${item.slug}`}
+                    className="flex flex-col gap-4 rounded-xl border border-[#e5e8ed] bg-white px-7 py-7 md:flex-row md:items-center md:gap-8 md:px-9"
+                  >
+                    <h3 className="rounded-[6px] bg-[#edf2ff] px-6 py-4 text-center text-[20px] font-semibold text-(--color-text-accent) md:min-w-[300px]">
+                      {item.name}
+                    </h3>
+                    <p className="text-[16px] leading-[26px] text-(--color-text-sub)">{item.description}</p>
+                  </Link>
+                ))}
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        </RevealOnScroll>
 
-        <section className="bg-[#f2f2f2] py-[60px] md:py-[100px]">
-          <div className="penta-container">
-            <SectionHeading>{composition.heading}</SectionHeading>
-            <div className="mt-8 flex h-[180px] items-center justify-center rounded-[14px] bg-[#7c7c7c] text-[15px] text-[#d6d9de] md:mt-[43px] md:h-[260px]">
-              {composition.placeholder}
+        <RevealOnScroll>
+          <section className="bg-[#f2f2f2]">
+            <div className="penta-container">
+              <div className="flex h-[180px] items-center justify-center rounded-[14px] bg-[#7c7c7c] text-[15px] text-[#d6d9de] md:h-[260px]">
+                {awardsPlaceholder}
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        </RevealOnScroll>
 
-        <section className="bg-[#f2f2f2] py-[60px] md:py-[100px]">
-          <FaqList heading={faq.heading} items={faq.items} />
-        </section>
+        <RevealOnScroll>
+          <section className="bg-[#f2f2f2] py-[60px] md:py-[100px]">
+            <div className="penta-container">
+              <SectionHeading>{composition.heading}</SectionHeading>
+              <div className="mt-8 flex h-[180px] items-center justify-center rounded-[14px] bg-[#7c7c7c] text-[15px] text-[#d6d9de] md:mt-[43px] md:h-[260px]">
+                {composition.placeholder}
+              </div>
+            </div>
+          </section>
+        </RevealOnScroll>
+
+        <RevealOnScroll>
+          <section className="bg-[#f2f2f2] py-[60px] md:py-[100px]">
+            <FaqList heading={faq.heading} items={faq.items} />
+          </section>
+        </RevealOnScroll>
       </main>
 
       <SiteFooter footer={content.footer} navigation={content.navigation} />
