@@ -587,7 +587,7 @@ D.AMO 상세 페이지 확인:
 
 ### 메인 페이지
 
-- Hero: `min-h-[500px] pt-[56px] pb-[96px]`(lg 이상 기존값), 타이틀 `clamp(48px,14vw,72px)`, 도형 wrapper `scale-[0.68] opacity-70`(lg 이상 원복).
+- Hero: `min-h-[500px] pt-[56px] pb-[96px]`(lg 이상 기존값), 타이틀 `clamp(48px,14vw,72px)`. CSS 도형(`HeroMainVisual`)은 배경 영상(`/video/main-hero.webm`) + 포스터(`/img/main-hero.jpeg`)로 교체. 타이틀 색은 영상 11–12초/23–24초에 검정↔흰색.
 - News: 모바일 세로 리스트(행 구분선, `py-[14px]`, 제목 16px, 날짜 14px). 데스크톱 grid는 `md:grid-cols-[46px_1fr_132px]` — 첫 컬럼(NEW 배지)을 92px→46px로 좁혀 제목과의 간격 축소.
 - Subscribe: 모바일 세로 stack(`h-auto p-6 gap-4`), input/button `w-full`(md 이상 원복).
 - ProductTabs: 탭 모바일 2열 grid(`h-[58px]`, 16px), 콘텐츠는 탭→설명→비주얼 순, 제품 비주얼 `scale-[0.62]`(sm `0.9`, lg 원복). 헤드라인은 모바일 34px. 헤드라인 첫 줄 마지막 글자("는")만 `font-extralight`.

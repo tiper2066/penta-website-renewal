@@ -36,4 +36,6 @@ flowchart TD
 ## 현재 상태
 
 - 완료 페이지: 메인(`/`), D.AMO 개요(`/products/data-security`), D.AMO 라인업 상세(`/products/data-security/[lineup]`)
-- 다음 단계: 콘텐츠 JSON 통일 → 기존 페이지 반응형 → 신규 페이지 추가
+- 콘텐츠 JSON 통일·반응형 완료. 메인 Hero 영상, 스크롤 등장, Stats 슬롯 숫자 반영.
+- 배포: GitHub `main` → Vercel (환경변수 없음).
+- 다음 단계: 신규 페이지 추가

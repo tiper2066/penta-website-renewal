@@ -24,21 +24,21 @@
 - 메인 페이지 `/` (Header, Hero, News, Subscribe, ProductTabs, Stats, Awards, Footer).
 - D.AMO 개요 페이지 `/products/data-security`.
 - D.AMO 라인업 상세 페이지 `/products/data-security/[lineup]`.
+- 메인 Hero는 배경 영상 + 타이틀 색 동기화. 홈/제품 페이지 스크롤 등장, 홈 Stats 슬롯 숫자.
 
 ### 3단계: 콘텐츠 JSON 통일
 
-상태: 진행
+상태: 완료
 
-- 메인 페이지는 JSON 기반이나, D.AMO 개요/라인업 상세는 하드코딩 상태.
 - 콘텐츠를 `src/content/site.json`, `src/content/pages/*.json`으로 분리하고 하드코딩 데이터를 JSON으로 이관.
 - 모든 페이지가 로더를 통해 JSON에서 콘텐츠를 읽도록 통일.
 
 ### 4단계: 반응형 구현
 
-상태: 진행
+상태: 완료
 
 - 기존 3개 페이지의 모바일/태블릿/데스크톱 대응.
-- 상세 계획: [RESPONSIVE_IMPLEMENTATION_PLAN.md](./RESPONSIVE_IMPLEMENTATION_PLAN.md).
+- 상세 계획 및 실제 반영값: [RESPONSIVE_IMPLEMENTATION_PLAN.md](./RESPONSIVE_IMPLEMENTATION_PLAN.md).
 
 ### 5단계: 신규 페이지 지속 추가
 

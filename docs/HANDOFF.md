@@ -20,6 +20,10 @@
   - D.AMO 라인업 상세 `/products/data-security/[lineup]` (`on-application`, `on-db`, `on-os`)
 - 콘텐츠 소스: 모든 페이지가 `src/content` JSON + `src/lib/content` 로더 기반으로 통일 완료.
 - 반응형: 위 3개 페이지 모바일/태블릿/데스크톱 대응 완료. 세부 반영값은 `RESPONSIVE_IMPLEMENTATION_PLAN.md`의 "구현 완료 메모" 참조.
+- 메인 Hero: CSS 도형 대신 배경 영상(`/video/main-hero.webm`) + 포스터(`/img/main-hero.jpeg`). 좌측 타이틀 색은 영상 시각에 맞춰 검정↔흰색 (11–12초 검정→흰, 23–24초 흰→검정). `prefers-reduced-motion`이면 영상 정지·검정 텍스트.
+- 스크롤 등장: `src/components/ui/reveal-on-scroll.tsx`. 히어로·푸터는 제외. 홈은 히어로 아래 섹션, D.AMO 개요는 히어로 아래 섹션, 라인업 상세는 **카드만**(탭/소개는 고정 — 탭 전환 시 흔들림 방지).
+- 홈 Stats: `src/components/ui/slot-stat-value.tsx`. `strong`의 숫자만 슬롯처럼 롤하고 `+`/`%`/해외지사 문구는 고정. 동작 줄이기면 최종 값 즉시 표시.
+- 배포: GitHub `main` → Vercel. 환경변수 없음. Framework Preset **Next.js**, Build `npm run build`, Install `npm install`, Output Directory 비움, Node 20+. `output: 'export'` 아님.
 - 검증 상태: `npm run typecheck`, `npm run lint`, `npm run build` 모두 통과.
 - 다음 단계: **신규 페이지 지속 추가** (STATIC_SITE_PLAN.md의 "신규 페이지 추가 표준 절차"와 "사이트맵 초안" 기준).
 
@@ -39,6 +43,8 @@ penta-web-renewal/
   public/
     assets/
     fonts/
+    img/           # main-hero.jpeg
+    video/         # main-hero.webm
   src/
     app/
       page.tsx                                  # 메인
@@ -47,8 +53,8 @@ penta-web-renewal/
     components/
       layout/      # site-header, site-footer
       sections/    # hero, news, subscribe, product-tabs, stats, awards, section-renderer
-      ui/          # primary-cta-link, tab-link, button 등
-      visuals/     # figma-visuals (CSS 도형)
+      ui/          # primary-cta-link, tab-link, reveal-on-scroll, slot-stat-value 등
+      visuals/     # figma-visuals (제품 비주얼 CSS 도형. HeroMainVisual은 제거됨)
     content/
       site.json                       # 전역: site, navigation, footer
       pages/
@@ -82,15 +88,22 @@ public/
     logos/ (penta-security.svg, damo.svg, wapples.svg, isign.svg, cloudbric.svg)
     awards/ (frost-sullivan.svg, gartner.svg, globee.svg, cyber-security.svg)
     products/ (damo-visual.svg, wapples-visual.svg, isign-visual.svg, cloudbric-visual.svg)
+  img/
+    main-hero.jpeg
+  video/
+    main-hero.webm
   fonts/
     pretendard/PretendardVariable.woff2
 ```
+
+`public/fonts/pretendard/otf/`는 코드에서 쓰이지 않아 커밋하지 않았습니다.
 
 ## 검증
 
 - `npm run dev`로 로컬 확인 (샌드박스에서는 `npm run dev -- --hostname 127.0.0.1`).
 - 커밋/공유 전 `npm run lint`, `npm run typecheck`, `npm run build` 확인.
 - 반응형은 360 / 390 / 430 / 768 / 1024 / 1440px 폭에서 확인.
+- Vercel은 Next.js 프리셋 기본값으로 배포. 환경변수·커스텀 빌드 명령 없음.
 
 ## 다음 채팅 시작 문구 예시
 

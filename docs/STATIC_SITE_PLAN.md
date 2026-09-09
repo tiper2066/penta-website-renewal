@@ -31,7 +31,7 @@
 - 아이콘: `lucide-react`
 - 폰트: Pretendard (로컬 woff2)
 - 콘텐츠: `src/content`의 JSON 파일
-- 배포 형태: 정적 프로토타입 (로컬 `npm run dev` 및 `npm run build` 중심)
+- 배포 형태: GitHub `main` → Vercel (Next.js 프리셋). 환경변수 없음. `output: 'export'` 아님.
 
 ## 3. 현재 상태
 
@@ -50,7 +50,8 @@
 
 1. 콘텐츠 JSON 통일 (하드코딩 → JSON): 완료
 2. 기존 3개 페이지 반응형 구현: 완료 (세부 반영값은 `RESPONSIVE_IMPLEMENTATION_PLAN.md`의 "구현 완료 메모" 참조)
-3. 신규 페이지 지속 추가: 진행 예정
+3. 메인 Hero 배경 영상 + 스크롤 등장/Stats 슬롯 모션: 완료
+4. 신규 페이지 지속 추가: 진행 예정
 
 ### 다음 단계
 
@@ -133,6 +134,8 @@ src/lib/content/
 - `src/components/ui/tab-link.tsx`: 상세 탭 링크 (반응형 폭)
 - `src/components/ui/section-heading.tsx`: 섹션 제목 스타일
 - `src/components/sections/faq-list.tsx`: FAQ 리스트 (heading + items)
+- `src/components/ui/reveal-on-scroll.tsx`: 뷰포트 진입 시 한 번만 아래에서 올라오는 등장 (히어로·푸터·라인업 탭에는 쓰지 않음)
+- `src/components/ui/slot-stat-value.tsx`: 통계 숫자의 슬롯 롤 (숫자만, 접미사/텍스트는 고정)
 
 앞으로 반복 패턴이 생기면 다음도 공통 컴포넌트로 정리한다.
 
